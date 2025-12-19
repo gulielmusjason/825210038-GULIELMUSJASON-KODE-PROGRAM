@@ -1,0 +1,115 @@
+<%@ Master Language="VB" %>
+<%@ Register TagPrefix="uc" TagName="Navbar" Src="/dashboard_pemeringkatan/ascx/navbar.ascx" %>
+<%@ Register TagPrefix="uc" TagName="Footer" Src="/dashboard_pemeringkatan/ascx/footer.ascx" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>
+        <asp:ContentPlaceHolder ID="TitleContent" runat="server">
+        </asp:ContentPlaceHolder>
+    </title>
+    <!-- Tell the browser to be responsive to screen width -->
+    <meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport">
+    
+    <!-- Bootstrap 3.3.6 -->
+    <link rel="stylesheet" href="/admin_lte/assets/css/bootstrap.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="/admin_lte/assets/css/font-awesome.css">
+    <!-- Ionicons -->
+    <link rel="stylesheet" href="/admin_lte/assets/css/ionicons.css">
+    <!-- Theme style -->
+    <link rel="stylesheet" href="/admin_lte/assets/css/AdminLTE.css">
+    <link rel="stylesheet" href="/admin_lte/assets/css/AdminLTE.min.css">
+    <!-- AdminLTE Skins. Choose a skin from the css/skins folder instead of downloading all of them to reduce the load. -->
+    <link rel="stylesheet" href="/admin_lte/assets/css/skins/_all-skins.css">
+    
+    <!-- fancybox -->
+    <link rel="stylesheet" href="/admin_lte/assets/css/jquery.fancybox.css" type="text/css" media="screen" />
+    
+    <!-- sweetalert2 -->
+    <link rel="stylesheet" href="/admin_lte310/plugins/sweetalert2/sweetalert2.min.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+
+    <!-- jQuery 2.2.3 -->
+    <script src="/admin_lte/assets/js/plugins/jQuery/jquery-2.2.3.min.js"></script>
+    <!-- Bootstrap 3.3.6 -->
+    <script src="/admin_lte/assets/js/bootstrap.min.js"></script>
+    <!-- SlimScroll -->
+    <script src="/admin_lte/assets/js/plugins/slimScroll/jquery.slimscroll.min.js"></script>
+    <!-- FastClick -->
+    <script src="/admin_lte/assets/js/plugins/fastclick/fastclick.js"></script>
+    <!-- AdminLTE App -->
+    <script src="/admin_lte/assets/js/AdminLTE/app.min.js"></script>
+    
+    <!-- DataTables -->
+    <script src="/admin_lte/assets/js/jquery.dataTables.min.js"></script>
+    <script src="/admin_lte/assets/js/jquery.dataTables.bootstrap.min.js"></script>
+    <script src="/admin_lte/assets/js/dataTables.buttons.min.js"></script>
+    
+    <!-- fancybox -->
+    <script type="text/javascript" language="javascript" src="/admin_lte/assets/js/jquery.fancybox.js"></script>
+    
+    <!-- sweetalert2 -->
+    <script type="text/javascript" src="/admin_lte310/plugins/sweetalert2/sweetalert2.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
+    <!-- Chart.js Datalabels Plugin -->
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0"></script>
+
+    <style>
+        .customPager a {
+            color: #000000;
+            background-color: #FFFFFF;
+            text-decoration: none;
+            padding: 6px 10px;
+            display: inline-block;
+            border-radius: 3px;
+            transition: background-color 0.3s;
+        }
+        .customPager a:hover {
+            background-color: #367fa9;
+            color: #FFFFFF;
+        }
+        .customPager span {
+            color: #FFFFFF;
+            padding: 6px 10px;
+            background-color: #367fa9;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body class="hold-transition skin-blue layout-top-nav">
+    <form id="form1" runat="server" enctype="multipart/form-data">
+        <div class="wrapper">          
+            <header class="main-header">
+                <uc:Navbar ID="Navbar1" runat="server" />
+            </header>
+
+            <div class="content-wrapper">
+                <div class="container-fluid">
+                    <asp:ContentPlaceHolder ID="MainContent" runat="server">
+                    </asp:ContentPlaceHolder>
+                </div>
+            </div>
+
+            <footer class="main-footer">
+                <uc:Footer ID="Footer1" runat="server" />
+            </footer>
+        </div>
+    </form>
+</body>
+</html>
+
+<script runat="server">
+    Sub Page_Load(sender As Object, e As EventArgs)
+    End Sub
+</script>
