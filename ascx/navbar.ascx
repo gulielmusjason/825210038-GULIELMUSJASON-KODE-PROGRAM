@@ -23,7 +23,7 @@
             <!-- Menu Data -->
             <ul class="nav navbar-nav">
                 <% If Session("pemerRole") = "admin" Or Session("pemerRole") = "superadmin" Then %>
-                <li class="dropdown" style="display:none;">
+                <li class="dropdown">
                     <a href="#" class="dropdown-toggle" data-toggle="dropdown">
                         Menu Data <span class="caret"></span>
                     </a>
