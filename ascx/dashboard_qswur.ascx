@@ -2144,7 +2144,7 @@
             CssClass="form-control" style="display: inline-block; width: 250px;">
         </asp:DropDownList>
 
-        <button type="button" class="btn btn-info" style="margin-left: 10px; background-color: #3c8dbc; border-color: #3c8dbc; display: none;" 
+        <button type="button" class="btn btn-info" style="margin-left: 10px; background-color: #3c8dbc; border-color: #3c8dbc;" 
             data-toggle="modal" data-target="#modalSummary">
             <i class="fa fa-list"></i> Ringkasan
         </button>
